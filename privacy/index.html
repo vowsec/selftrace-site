@@ -64,7 +64,7 @@
 <p>Client dependencies, verifiable in <code>app/pubspec.yaml</code>: <code>http</code>, <code>shared_preferences</code>, <code>provider</code>, <code>url_launcher</code>, <code>path_provider</code>, <code>pdf</code>, <code>share_plus</code>, <code>intl</code>, <code>crypto</code>. No Firebase, no Facebook SDK, no Adjust/AppsFlyer, no Sentry.</p>
 <h3 id="sec-7">4. Where your username is sent</h3>
 <p>A scan means we ask several hundred public sites whether a username exists, by requesting public pages such as <code>https://site/users/&lt;username&gt;</code>.</p>
-<ol><li><strong>Those sites see your username.</strong> That is the feature; it cannot be avoided. The site list is <code>server/scanner/data/sites.json</code> and is publicly inspectable.</li><li><strong>They do not see your IP.</strong> Requests originate from our servers.</li><li><strong>They see no email, no cookie, no credential.</strong> The requests are anonymous: no logged-in session, no referer pointing back to you.</li><li><strong>We only request public pages.</strong> No login, no CAPTCHA circumvention, no private APIs.</li></ol>
+<ol><li><strong>Those sites see your username.</strong> That is the feature; it cannot be avoided. The list of sites we check is shown in the app's source directory page, so you can see exactly where we looked.</li><li><strong>They do not see your IP.</strong> Requests originate from our servers.</li><li><strong>They see no email, no cookie, no credential.</strong> The requests are anonymous: no logged-in session, no referer pointing back to you.</li><li><strong>We only request public pages.</strong> No login, no CAPTCHA circumvention, no private APIs.</li></ol>
 <p>⚠️ <strong>Do not scan someone else's username.</strong> A username may belong to a real person; if it is not yours, you are processing another person's personal data. The Terms of Service make this a representation and warranty by you.</p>
 <h3 id="sec-8">4b. What the exposure scan sends about you</h3>
 <p>The exposure scan is a separate path: it sends your identifier <strong>as a search keyword</strong> to a search provider, which then queries the public web. Two routes, each with its <strong>own</strong> separate consent:</p>
@@ -191,7 +191,7 @@
 <p>这是本产品最需要说清楚的一件事。</p>
 <p><strong>体检 = 我们代替你去问几百个公开站点「这个用户名有没有注册」。</strong>具体做法是请求形如 <code>https://某站/users/&lt;你的用户名&gt;</code> 的公开页面，看它返回什么。</p>
 <p>因此：</p>
-<ol><li><strong>被扫描的站点会看到你的用户名。</strong> 这是功能本身，无法回避。站点列表在 <code>server/scanner/data/sites.json</code>，可公开查阅。</li><li><strong>它们看不到你的 IP。</strong> 请求从我们的服务器发出，站点看到的是我们的机房 IP。我们不会为了「像真人」而伪造来源。</li><li><strong>它们看不到你的邮箱、cookie、任何账号凭据。</strong> 我们发的是<strong>不带任何身份信息</strong>的匿名请求（没有登录态、没有 referer 指向你）。</li><li><strong>我们只请求公开页面。</strong> 不登录、不绕验证码、不试探私有接口。</li></ol>
+<ol><li><strong>被扫描的站点会看到你的用户名。</strong> 这是功能本身，无法回避。本次查了哪些站点，在应用内的「入口目录」页可以逐条看到。</li><li><strong>它们看不到你的 IP。</strong> 请求从我们的服务器发出，站点看到的是我们的机房 IP。我们不会为了「像真人」而伪造来源。</li><li><strong>它们看不到你的邮箱、cookie、任何账号凭据。</strong> 我们发的是<strong>不带任何身份信息</strong>的匿名请求（没有登录态、没有 referer 指向你）。</li><li><strong>我们只请求公开页面。</strong> 不登录、不绕验证码、不试探私有接口。</li></ol>
 <p>⚠️ <strong>请不要用本产品去查别人的用户名。</strong> 用户名可能对应一个真实的人，你查的如果不是你自己，你就在处理他人的个人数据。服务条款把这一点写成你的声明与保证。</p>
 <h3 id="sec-35">4b. 暴露面扫描会把你的什么发出去</h3>
 <p>「暴露面扫描」是另一条链路：<strong>把你的标识符作为搜索关键词，发给搜索服务供应商</strong>，由它去检索公开网页。这里必须逐项说清，因为它比体检更敏感。</p>
