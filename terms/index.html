@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SelfTrace 服务条款</title>
+<title>SelfTrace Terms of Service</title>
 <style>
   body{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans SC",sans-serif;
        max-width:760px;margin:0 auto;padding:24px;line-height:1.75;color:#1a1a1a}
@@ -12,6 +12,7 @@
   h3{font-size:1rem;margin-top:24px}
   h4{font-size:.95rem;margin-top:18px;color:#555}
   .meta{color:#666;font-size:.85rem;margin-bottom:24px}
+  .meta .langs{margin-top:6px}
   .meta .status{background:#fff4e5;border-left:4px solid #e08a00;padding:8px 12px;
     border-radius:0 6px 6px 0;margin-top:10px;color:#7a4a00}
   .table-wrap{overflow-x:auto;margin:14px 0}
@@ -28,66 +29,15 @@
 </style>
 </head>
 <body>
-<h1>SelfTrace 服务条款</h1>
-<div class="meta">
-  版本 <b>v1</b> · 本页与产品内注册时展示的条款为同一文档。
-  <div class="status">
-    ⚠️ 本文档标注为<b>草案</b> —— 产品尚未正式上线。草案期标记为阻塞的条目
-    （运营主体、联系邮箱等）补齐之前，不面向公众发布。
-  </div>
-</div>
-<h1 id="sec-1">SelfTrace 服务条款</h1>
-<blockquote><strong>状态</strong>：草案 v1（2026-10-18）。产品<strong>尚未上线</strong>。<strong>本文档同样遵循&quot;逐条对齐事实&quot;的写法</strong>：条款里的每一个数字（配额、商品、退款口径）都实抄自代码，不是抄模板。数字来源在括号里标明出处模块。<strong>版本号规则</strong>：头部版本号 = 用户同意时记录的那个版本（服务端<code>consent.TERMS_VERSION</code> 与它逐字一致，机制与隐私政策相同，见<code>privacy-policy.md</code> 的版本号规则）。改实质内容必须同步升版本。</blockquote>
-<hr>
-<h2 id="sec-3">中文版</h2>
-<h3 id="sec-4">0. 一句话</h3>
-<p>SelfTrace 帮你检查<strong>你自己的</strong>密码是否出现在公开泄露数据里。使用本服务的前提是：你只查自己有权查询的账号，并把结果当作&quot;参考线索&quot;而不是&quot;安全保证&quot;。</p>
-<h3 id="sec-5">1. 谁在运营本服务</h3>
-<div class="table-wrap"><table><thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
-<tr><td>运营主体</td><td><strong>刘慧泉</strong>（个人开发者，品牌 vowsec）。本服务面向中国大陆以外的用户运营</td></tr>
-<tr><td>所在辖区</td><td>中国（运营者所在地）</td></tr>
-<tr><td>联系邮箱</td><td><code>support@vowsec.com</code></td></tr>
-<tr><td>通讯地址</td><td>北京市东城区前永康胡同 23 号 6 幢一层，邮编 100011，中国</td></tr>
-<tr><td>数据存放地</td><td>Render <code>oregon</code> 区（<strong>美国</strong>）</td></tr>
-<tr><td>官网</td><td><code>https://selftrace.vowsec.com</code></td></tr>
-</tbody></table></div>
-<p>本条款与《隐私政策》（<code>https://selftrace.vowsec.com/privacy</code>）共同构成你与本服务之间的完整约定。两者冲突时，关于个人数据如何处理的部分以隐私政策为准。</p>
-<h3 id="sec-6">2. 账号</h3>
-<ul><li>注册需要提供<strong>邮箱和密码</strong>。密码<strong>永远不会离开你的手机</strong> ——服务器只保存其加盐哈希用于登录校验（来源：<code>auth.js</code>）。</li><li>你对账号和密码的保管负责。经由你的账号发起的一切操作视为你本人操作。</li><li>最低年龄：<strong>16 岁</strong>。本服务不面向 16 岁以下用户（与隐私政策 §9 一致）。</li><li>一个邮箱一个账号。删除账号是即时软删除 + 7 天后彻底删除（流程见隐私政策 §6，入口在应用内「账号」页与<code>https://selftrace.vowsec.com/account/delete</code>）。</li></ul>
-<h3 id="sec-7">3. 授予你的许可</h3>
-<p>我们授予你<strong>个人的、不可转让的、可撤销的</strong>许可，供你在本人的手机上安装和使用 SelfTrace。你不得转授权、出售、再许可或对本服务做逆向工程（法律明确允许的范围除外）。</p>
-<h3 id="sec-8">4. 使用限制（核心条款）</h3>
-<p>SelfTrace 的体检功能查询的是公开泄露数据库中的账号暴露记录。因此<strong>使用目的与方式受到严格限制</strong>：</p>
-<p><strong>你承诺：</strong></p>
-<ol><li><strong>只查询属于你自己的账号</strong> —— 你本人注册的邮箱/用户名，或你获得明确授权代查的账号。</li><li><strong>不将本服务用于任何形式的骚扰、人肉搜索（doxxing）、背景调查、纠纷报复或对第三方的窥探</strong>。批量查询他人账号属于明确禁止的行为。</li><li>不利用体检结果去访问、登录或&quot;接管&quot;任何账号 —— 结果只告诉你&quot;这个密码曾出现在泄露数据里&quot;，不授予你任何访问权限。</li><li>不规避速率限制、配额或付费墙，不使用自动化脚本批量调用接口。</li></ol>
-<p><strong>我们可以做什么：</strong> 对违反上述限制的账号，我们保留限制功能、暂停服务或终止账号的权利（见 §7）。明显滥用模式（如短时间大量查询不同账号）会被服务端速率限制拦截（来源：<code>ratelimit.js</code>、<code>scan.js</code>）。</p>
-<h3 id="sec-9">5. 体检结果的性质（重要免责）</h3>
-<ul><li>体检结果来自<strong>公开的泄露数据源</strong>（Have I Been Pwned 等，完整清单与逐源口径见隐私政策附录 A）。这些数据由第三方收集与发布，我们<strong>不控制其准确性</strong>。</li><li>&quot;干净&quot;的结论<strong>不等于</strong>账号安全 —— 只表示该密码（的 SHA-1 前缀）未在我们查询的数据源中命中。改用泄露库之外的新密码才是根本防护。</li><li>报告中的站点名称来自泄露数据的原始记录，<strong>可能存在错误、伪造或过期信息</strong>，不应作为针对任何第三方的指控依据。</li><li>本服务是信息参考工具，<strong>不构成安全审计、法律意见或任何形式的担保</strong>。</li></ul>
-<h3 id="sec-10">6. 订阅与付款</h3>
-<div class="table-wrap"><table><thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
-<tr><td>免费档</td><td>每月 <strong>1</strong> 次体检（来源：<code>config.js</code> <code>PLAN_FREE_SCANS_PER_MONTH=1</code>）</td></tr>
-<tr><td>Pro 档</td><td>每月 <strong>30</strong> 次体检，<strong>按月订阅</strong>（来源：<code>PLAN_PRO_SCANS_PER_MONTH=30</code>、<code>scan.js scanLimitFor</code>）</td></tr>
-<tr><td>商品</td><td>Google Play：<code>selftrace.pro</code>；App Store：<code>selftrace.pro.monthly</code></td></tr>
-<tr><td>付款渠道</td><td>全部经由 <strong>Google Play / App Store 内购</strong>，我们<strong>不经手</strong>你的支付卡信息</td></tr>
-<tr><td>订阅状态</td><td>以商店服务器的响应为准（来源：<code>billing.js</code> —— 到期时间一律取自商店响应）</td></tr>
-</tbody></table></div>
-<ul><li><strong>取消订阅</strong>：请通过 Google Play 或 App Store 的订阅管理取消。取消后当前计费周期内仍可使用，到期不续。</li><li><strong>退款</strong>：按各商店的退款政策办理，向商店申请，<strong>不是</strong>向我们申请。</li><li>⚠️ <strong>删除账号不会自动取消订阅，也不会触发退款。</strong> 删除账号不碰任何商店动作 —— 请先到 Google Play 或 App Store 手动取消订阅，否则到期仍会扣款。删除流程中我们会明确告知这一点（与隐私政策 §6 逐字一致）。</li><li>配额按自然月计量，未用完的次数<strong>不结转</strong>（来源：<code>consumeQuota(userId, 'scan', limit, 'month')</code>）。</li></ul>
-<h3 id="sec-11">7. 终止与暂停</h3>
-<ul><li><strong>你随时可以终止</strong>：删除账号即终止本条款对你账号的效力（订阅按 §6 单独处理）。</li><li><strong>我们可以暂停或终止</strong>：当你违反 §4 使用限制、滥用服务，或存在我们合理认为有法律风险的行为时。我们会尽力事先告知（除非法律禁止或通知本身有风险），但没有义务为滥用账号保留数据。</li><li><strong>服务可能中断</strong>：本服务按&quot;现状&quot;提供。依赖的第三方数据源、托管平台（Render）或商店服务的变更、故障都可能造成功能中断；我们会用合理努力维持可用性，但不承诺不中断。</li></ul>
-<h3 id="sec-12">8. 责任限制</h3>
-<p>在法律允许的最大范围内：</p>
-<ul><li>我们<strong>不对间接的、附带的、特殊的、惩罚性的损害</strong>承担责任，包括因账号泄露导致的损失 —— 见 §5：体检结果只是线索，不是担保。</li><li>累计责任总额<strong>不超过你在索赔前 12 个月内为本服务实际支付的金额</strong> （免费用户为 0）。</li><li>某些辖区不允许排除或限制某些保证或责任，因此上述限制可能对你部分不适用。</li></ul>
-<h3 id="sec-13">9. 条款的变更</h3>
-<ul><li>我们可能更新本条款。<strong>实质变更</strong>会通过应用内提示告知，并按与隐私政策相同的同意机制处理：你需重新同意后才能继续使用体检功能（来源：<code>consent.js</code> 的 kind <code>terms</code>，与 <code>privacy</code> 并列）。</li><li>变更后继续使用（同意之后）即视为接受新版条款。</li><li>版本历史以服务端记录的同意日志为准（时间 + 版本号）。</li></ul>
-<h3 id="sec-14">10. 适用法律与争议</h3>
-<ul><li>本条款适用<strong>中华人民共和国法律</strong>（不含港澳台地区法律），不考虑法律冲突规范 —— 因为我们是位于中国的运营者。</li><li>你依据所在辖区消费者保护法规享有的强制性权利不受影响。</li><li>先友好协商：纠纷请先写信到 <code>support@vowsec.com</code>，我们会认真回应。</li></ul>
-<h3 id="sec-15">11. 联系方式</h3>
-<p>对条款有任何问题：<code>support@vowsec.com</code>（即隐私政策 §12 的支持邮箱，一个真实有人看的邮箱）。</p>
-<hr>
-<h2 id="sec-17">English version</h2>
-<h3 id="sec-18">0. In one sentence</h3>
+<h1>SelfTrace Terms of Service</h1>
+<div class="meta">Version <b>v1</b> · This page is the same document shown at sign-up inside the app.<div class="langs"><a href="#sec-2">English</a> · <a href="#sec-16">中文</a></div></div>
+<h1 id="sec-1">SelfTrace 服务条款 · Terms of Service</h1>
+<p><strong>English</strong> ・ <a href="#中文版" rel="noopener">中文</a></p>
+<blockquote>Version / 版本：v1（2026-10-18）・ Operator / 运营者：Vowsec（刘慧泉）</blockquote>
+<h2 id="sec-2">English version</h2>
+<h3 id="sec-3">0. In one sentence</h3>
 <p>SelfTrace checks whether <strong>your own</strong> passwords have appeared in publicly known data breaches. By using the service you agree to: only look up accounts you are entitled to check, and treat the results as &quot;leads&quot;, not &quot;security guarantees&quot;.</p>
-<h3 id="sec-19">1. Who operates this service</h3>
+<h3 id="sec-4">1. Who operates this service</h3>
 <div class="table-wrap"><table><thead><tr><th>Item</th><th>Content</th></tr></thead><tbody>
 <tr><td>Operator</td><td><strong>Huiquan Liu</strong> (individual developer, brand: vowsec). The service is operated for users outside mainland China</td></tr>
 <tr><td>Jurisdiction</td><td>China (operator's location)</td></tr>
@@ -97,18 +47,18 @@
 <tr><td>Website</td><td><code>https://selftrace.vowsec.com</code></td></tr>
 </tbody></table></div>
 <p>These Terms together with the Privacy Policy (<code>https://selftrace.vowsec.com/privacy</code>) form the entire agreement between you and the service. Where they conflict on the handling of personal data, the Privacy Policy prevails.</p>
-<h3 id="sec-20">2. Accounts</h3>
+<h3 id="sec-5">2. Accounts</h3>
 <ul><li>Registration requires an <strong>email and password</strong>. Your password <strong>never leaves your phone</strong> — the server stores only a salted hash for login verification (source: <code>auth.js</code>).</li><li>You are responsible for safeguarding your credentials. Actions taken through your account are deemed yours.</li><li>Minimum age: <strong>16</strong>. The service is not directed to users under 16 (consistent with Privacy Policy §9).</li><li>One account per email. Account deletion is an immediate soft delete followed by permanent deletion after 7 days (see Privacy Policy §6; entry points: in-app Account page and <code>https://selftrace.vowsec.com/account/delete</code>).</li></ul>
-<h3 id="sec-21">3. License to you</h3>
+<h3 id="sec-6">3. License to you</h3>
 <p>We grant you a <strong>personal, non-transferable, revocable</strong> license to install and use SelfTrace on devices you own. You may not sublicense, sell, or reverse engineer the service, except where the law expressly allows.</p>
-<h3 id="sec-22">4. Acceptable use (core clause)</h3>
+<h3 id="sec-7">4. Acceptable use (core clause)</h3>
 <p>The scan feature queries public breach records. Therefore <strong>what you may look up, and why, is strictly limited</strong>:</p>
 <p><strong>You agree to:</strong></p>
 <ol><li><strong>Only look up accounts that are your own</strong> — emails/usernames you registered yourself, or accounts you are explicitly authorized to check on behalf of their owner.</li><li><strong>Never use the service for harassment, doxxing, background checks, dispute retaliation, or snooping on third parties.</strong> Bulk lookups of other people's accounts are explicitly prohibited.</li><li>Not use scan results to access, log into, or &quot;take over&quot; any account — results only tell you that a password (its SHA-1 prefix) appeared in breach data; they grant no access.</li><li>Not bypass rate limits, quotas, or the paywall, and not script bulk API calls.</li></ol>
 <p><strong>What we may do:</strong> for accounts violating these limits we reserve the right to restrict features, suspend service, or terminate the account (§7). Obvious abuse patterns (e.g. many different accounts queried in a short time) are blocked server-side (source: <code>ratelimit.js</code>, <code>scan.js</code>).</p>
-<h3 id="sec-23">5. Nature of scan results (important disclaimer)</h3>
+<h3 id="sec-8">5. Nature of scan results (important disclaimer)</h3>
 <ul><li>Results come from <strong>publicly available breach data sources</strong> (Have I Been Pwned and others; full list and per-source semantics in the Privacy Policy appendix A). That data is collected and published by third parties whose accuracy we <strong>do not control</strong>.</li><li>A &quot;clean&quot; result is <strong>not</strong> a safety guarantee — it only means the password (its SHA-1 prefix) did not match our queried sources. Using a fresh password outside breach corpora is the real protection.</li><li>Site names in reports come from original breach records and <strong>may be wrong, fabricated, or outdated</strong>; they must not be used as grounds for accusations against any third party.</li><li>The service is an informational reference tool. It <strong>is not a security audit, legal advice, or any warranty of any kind</strong>.</li></ul>
-<h3 id="sec-24">6. Subscription and payments</h3>
+<h3 id="sec-9">6. Subscription and payments</h3>
 <div class="table-wrap"><table><thead><tr><th>Item</th><th>Content</th></tr></thead><tbody>
 <tr><td>Free tier</td><td><strong>1</strong> scan per month (source: <code>config.js</code> <code>PLAN_FREE_SCANS_PER_MONTH=1</code>)</td></tr>
 <tr><td>Pro tier</td><td><strong>30</strong> scans per month, <strong>monthly subscription</strong> (source: <code>PLAN_PRO_SCANS_PER_MONTH=30</code>, <code>scan.js scanLimitFor</code>)</td></tr>
@@ -117,25 +67,67 @@
 <tr><td>Subscription state</td><td>As reported by the store servers (source: <code>billing.js</code> — expiry always taken from the store response)</td></tr>
 </tbody></table></div>
 <ul><li><strong>Cancel</strong> via Google Play or App Store subscription management. Cancellation keeps access until the end of the current billing period.</li><li><strong>Refunds</strong> are handled under each store's refund policy — apply to the store, <strong>not</strong> to us.</li><li>⚠️ <strong>Deleting your account does not cancel your subscription and does not trigger a refund.</strong> Account deletion touches no store action — cancel the subscription in Google Play or the App Store first, or you will still be charged at renewal. The deletion flow tells you this explicitly (verbatim consistent with Privacy Policy §6).</li><li>Quotas are metered per calendar month; unused scans <strong>do not roll over</strong> (source: <code>consumeQuota(userId, 'scan', limit, 'month')</code>).</li></ul>
-<h3 id="sec-25">7. Termination and suspension</h3>
+<h3 id="sec-10">7. Termination and suspension</h3>
 <ul><li><strong>You may terminate at any time</strong>: deleting your account ends these Terms for your account (subscriptions handled separately per §6).</li><li><strong>We may suspend or terminate</strong>: if you violate §4, abuse the service, or engage in conduct we reasonably deem legally risky. We will try to give advance notice (unless prohibited or risky to do so), but we have no obligation to preserve data of abusive accounts.</li><li><strong>The service may be interrupted</strong>: it is provided &quot;as is&quot;. Changes or failures in third-party data sources, the hosting platform (Render), or store services can interrupt features; we will make reasonable efforts to maintain availability, but promise no uptime.</li></ul>
-<h3 id="sec-26">8. Limitation of liability</h3>
+<h3 id="sec-11">8. Limitation of liability</h3>
 <p>To the maximum extent permitted by law:</p>
 <ul><li>We are <strong>not liable for indirect, incidental, special, or punitive damages</strong>, including losses arising from account compromise — see §5: scan results are leads, not guarantees.</li><li>Our aggregate liability is capped at <strong>the amount you actually paid for the service in the 12 months before the claim</strong> (zero for free users).</li><li>Some jurisdictions do not allow the exclusion or limitation of certain warranties or liabilities, so parts of the above may not apply to you.</li></ul>
-<h3 id="sec-27">9. Changes to these Terms</h3>
+<h3 id="sec-12">9. Changes to these Terms</h3>
 <ul><li>We may update these Terms. <strong>Material changes</strong> are announced in-app and handled through the same consent mechanism as the Privacy Policy: you must re-consent before continuing to use scan features (source: <code>consent.js</code> kind <code>terms</code>, alongside <code>privacy</code>).</li><li>Continued use (after consenting) constitutes acceptance of the updated Terms.</li><li>Version history is anchored by the consent log kept server-side (timestamp + version).</li></ul>
-<h3 id="sec-28">10. Governing law and disputes</h3>
+<h3 id="sec-13">10. Governing law and disputes</h3>
 <ul><li>These Terms are governed by the <strong>laws of the People's Republic of China</strong> (excluding laws of its Hong Kong, Macao, and Taiwan regions), without regard to conflict-of-law rules — because the operator is located in China.</li><li>Mandatory consumer-protection rights in your jurisdiction of residence are not affected.</li><li>Talk first: email <code>support@vowsec.com</code> before pursuing any formal dispute; we will respond in good faith.</li></ul>
-<h3 id="sec-29">11. Contact</h3>
+<h3 id="sec-14">11. Contact</h3>
 <p>Questions about these Terms: <code>support@vowsec.com</code> (the same support mailbox as Privacy Policy §12 — one mailbox a real human reads).</p>
 <hr>
-<h2 id="sec-31">维护注记（不属于条款正文）</h2>
-<ul><li>本文数字来源：<code>server/api/src/config.js</code>（<code>PLAN_FREE_SCANS_PER_MONTH=1</code>、 <code>PLAN_PRO_SCANS_PER_MONTH=30</code>、<code>GOOGLE_PLAY_PRO_SUBSCRIPTION_ID</code>、 <code>APP_STORE_PRO_PRODUCT_ID</code>）、<code>scan.js</code>（<code>scanLimitFor</code>、月度配额桶）、 <code>billing.js</code>（商店响应为准）。<strong>改配额或商品 ID 必须同步改这里并升版本。</strong></li><li>与隐私政策共享的事实（运营主体、数据存放地、删除流程、年龄线）改动时<strong>两份文档必须一起改、一起升版本</strong> —— 三方锚点：本文档头部版本 ↔ <code>consent.TERMS_VERSION</code> ↔ 客户端 <code>ConsentNotice.termsVersion</code>。</li></ul>
+<h2 id="sec-16">中文版</h2>
+<h3 id="sec-17">0. 一句话</h3>
+<p>SelfTrace 帮你检查<strong>你自己的</strong>密码是否出现在公开泄露数据里。使用本服务的前提是：你只查自己有权查询的账号，并把结果当作&quot;参考线索&quot;而不是&quot;安全保证&quot;。</p>
+<h3 id="sec-18">1. 谁在运营本服务</h3>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>运营主体</td><td><strong>刘慧泉</strong>（个人开发者，品牌 vowsec）。本服务面向中国大陆以外的用户运营</td></tr>
+<tr><td>所在辖区</td><td>中国（运营者所在地）</td></tr>
+<tr><td>联系邮箱</td><td><code>support@vowsec.com</code></td></tr>
+<tr><td>通讯地址</td><td>北京市东城区前永康胡同 23 号 6 幢一层，邮编 100011，中国</td></tr>
+<tr><td>数据存放地</td><td>Render <code>oregon</code> 区（<strong>美国</strong>）</td></tr>
+<tr><td>官网</td><td><code>https://selftrace.vowsec.com</code></td></tr>
+</tbody></table></div>
+<p>本条款与《隐私政策》（<code>https://selftrace.vowsec.com/privacy</code>）共同构成你与本服务之间的完整约定。两者冲突时，关于个人数据如何处理的部分以隐私政策为准。</p>
+<h3 id="sec-19">2. 账号</h3>
+<ul><li>注册需要提供<strong>邮箱和密码</strong>。密码<strong>永远不会离开你的手机</strong> ——服务器只保存其加盐哈希用于登录校验（来源：<code>auth.js</code>）。</li><li>你对账号和密码的保管负责。经由你的账号发起的一切操作视为你本人操作。</li><li>最低年龄：<strong>16 岁</strong>。本服务不面向 16 岁以下用户（与隐私政策 §9 一致）。</li><li>一个邮箱一个账号。删除账号是即时软删除 + 7 天后彻底删除（流程见隐私政策 §6，入口在应用内「账号」页与<code>https://selftrace.vowsec.com/account/delete</code>）。</li></ul>
+<h3 id="sec-20">3. 授予你的许可</h3>
+<p>我们授予你<strong>个人的、不可转让的、可撤销的</strong>许可，供你在本人的手机上安装和使用 SelfTrace。你不得转授权、出售、再许可或对本服务做逆向工程（法律明确允许的范围除外）。</p>
+<h3 id="sec-21">4. 使用限制（核心条款）</h3>
+<p>SelfTrace 的体检功能查询的是公开泄露数据库中的账号暴露记录。因此<strong>使用目的与方式受到严格限制</strong>：</p>
+<p><strong>你承诺：</strong></p>
+<ol><li><strong>只查询属于你自己的账号</strong> —— 你本人注册的邮箱/用户名，或你获得明确授权代查的账号。</li><li><strong>不将本服务用于任何形式的骚扰、人肉搜索（doxxing）、背景调查、纠纷报复或对第三方的窥探</strong>。批量查询他人账号属于明确禁止的行为。</li><li>不利用体检结果去访问、登录或&quot;接管&quot;任何账号 —— 结果只告诉你&quot;这个密码曾出现在泄露数据里&quot;，不授予你任何访问权限。</li><li>不规避速率限制、配额或付费墙，不使用自动化脚本批量调用接口。</li></ol>
+<p><strong>我们可以做什么：</strong> 对违反上述限制的账号，我们保留限制功能、暂停服务或终止账号的权利（见 §7）。明显滥用模式（如短时间大量查询不同账号）会被服务端速率限制拦截（来源：<code>ratelimit.js</code>、<code>scan.js</code>）。</p>
+<h3 id="sec-22">5. 体检结果的性质（重要免责）</h3>
+<ul><li>体检结果来自<strong>公开的泄露数据源</strong>（Have I Been Pwned 等，完整清单与逐源口径见隐私政策附录 A）。这些数据由第三方收集与发布，我们<strong>不控制其准确性</strong>。</li><li>&quot;干净&quot;的结论<strong>不等于</strong>账号安全 —— 只表示该密码（的 SHA-1 前缀）未在我们查询的数据源中命中。改用泄露库之外的新密码才是根本防护。</li><li>报告中的站点名称来自泄露数据的原始记录，<strong>可能存在错误、伪造或过期信息</strong>，不应作为针对任何第三方的指控依据。</li><li>本服务是信息参考工具，<strong>不构成安全审计、法律意见或任何形式的担保</strong>。</li></ul>
+<h3 id="sec-23">6. 订阅与付款</h3>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>内容</th></tr></thead><tbody>
+<tr><td>免费档</td><td>每月 <strong>1</strong> 次体检（来源：<code>config.js</code> <code>PLAN_FREE_SCANS_PER_MONTH=1</code>）</td></tr>
+<tr><td>Pro 档</td><td>每月 <strong>30</strong> 次体检，<strong>按月订阅</strong>（来源：<code>PLAN_PRO_SCANS_PER_MONTH=30</code>、<code>scan.js scanLimitFor</code>）</td></tr>
+<tr><td>商品</td><td>Google Play：<code>selftrace.pro</code>；App Store：<code>selftrace.pro.monthly</code></td></tr>
+<tr><td>付款渠道</td><td>全部经由 <strong>Google Play / App Store 内购</strong>，我们<strong>不经手</strong>你的支付卡信息</td></tr>
+<tr><td>订阅状态</td><td>以商店服务器的响应为准（来源：<code>billing.js</code> —— 到期时间一律取自商店响应）</td></tr>
+</tbody></table></div>
+<ul><li><strong>取消订阅</strong>：请通过 Google Play 或 App Store 的订阅管理取消。取消后当前计费周期内仍可使用，到期不续。</li><li><strong>退款</strong>：按各商店的退款政策办理，向商店申请，<strong>不是</strong>向我们申请。</li><li>⚠️ <strong>删除账号不会自动取消订阅，也不会触发退款。</strong> 删除账号不碰任何商店动作 —— 请先到 Google Play 或 App Store 手动取消订阅，否则到期仍会扣款。删除流程中我们会明确告知这一点（与隐私政策 §6 逐字一致）。</li><li>配额按自然月计量，未用完的次数<strong>不结转</strong>（来源：<code>consumeQuota(userId, 'scan', limit, 'month')</code>）。</li></ul>
+<h3 id="sec-24">7. 终止与暂停</h3>
+<ul><li><strong>你随时可以终止</strong>：删除账号即终止本条款对你账号的效力（订阅按 §6 单独处理）。</li><li><strong>我们可以暂停或终止</strong>：当你违反 §4 使用限制、滥用服务，或存在我们合理认为有法律风险的行为时。我们会尽力事先告知（除非法律禁止或通知本身有风险），但没有义务为滥用账号保留数据。</li><li><strong>服务可能中断</strong>：本服务按&quot;现状&quot;提供。依赖的第三方数据源、托管平台（Render）或商店服务的变更、故障都可能造成功能中断；我们会用合理努力维持可用性，但不承诺不中断。</li></ul>
+<h3 id="sec-25">8. 责任限制</h3>
+<p>在法律允许的最大范围内：</p>
+<ul><li>我们<strong>不对间接的、附带的、特殊的、惩罚性的损害</strong>承担责任，包括因账号泄露导致的损失 —— 见 §5：体检结果只是线索，不是担保。</li><li>累计责任总额<strong>不超过你在索赔前 12 个月内为本服务实际支付的金额</strong> （免费用户为 0）。</li><li>某些辖区不允许排除或限制某些保证或责任，因此上述限制可能对你部分不适用。</li></ul>
+<h3 id="sec-26">9. 条款的变更</h3>
+<ul><li>我们可能更新本条款。<strong>实质变更</strong>会通过应用内提示告知，并按与隐私政策相同的同意机制处理：你需重新同意后才能继续使用体检功能（来源：<code>consent.js</code> 的 kind <code>terms</code>，与 <code>privacy</code> 并列）。</li><li>变更后继续使用（同意之后）即视为接受新版条款。</li><li>版本历史以服务端记录的同意日志为准（时间 + 版本号）。</li></ul>
+<h3 id="sec-27">10. 适用法律与争议</h3>
+<ul><li>本条款适用<strong>中华人民共和国法律</strong>（不含港澳台地区法律），不考虑法律冲突规范 —— 因为我们是位于中国的运营者。</li><li>你依据所在辖区消费者保护法规享有的强制性权利不受影响。</li><li>先友好协商：纠纷请先写信到 <code>support@vowsec.com</code>，我们会认真回应。</li></ul>
+<h3 id="sec-28">11. 联系方式</h3>
+<p>对条款有任何问题：<code>support@vowsec.com</code>（即隐私政策 §12 的支持邮箱，一个真实有人看的邮箱）。</p>
+<hr>
 <div class="foot">
-  SelfTrace ·
-  <a href="/privacy">隐私政策</a> ·
-  <a href="/account/delete">删除账号</a> ·
-  有疑问或请求行使权利，请发信到 support@vowsec.com。
+  SelfTrace · <a href="/privacy">Privacy Policy</a> ·
+  <a href="/account/delete">Delete account</a> ·
+  Questions or rights requests: support@vowsec.com.
 </div>
 </body>
 </html>
